@@ -47,6 +47,17 @@ a{color:white;text-decoration:none;}
 footer{padding:20px;color:#555;font-size:13px;}
 </style>
 </head>
+ 
+<script>
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker.register("./service-worker.js")
+      .then(() => console.log("MTT News App Ready"))
+      .catch(error => console.error("Service Worker Error:", error));
+  });
+}
+</script>
+
 <body>
 <header>
 <img src="icon-192.png" class="logo" alt="MTT News Logo">
