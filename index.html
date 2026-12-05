@@ -2,6 +2,55 @@
 <!DOCTYPE html>
 <html lang="mr">
 <head>
+ 
+<!DOCTYPE html>
+<html lang="mr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#10264a">
+<title>महाराष्ट्र टुडे TV न्यूज 24×7</title>
+<link rel="manifest" href="./manifest.json">
+<style>
+body{margin:0;font-family:Arial,sans-serif;background:#f2f4f8;text-align:center}
+header{background:#10264a;color:white;padding:20px 10px}
+.logo{width:110px;height:110px;object-fit:contain;border-radius:15px}
+h1{font-size:22px;margin:10px 0}
+.tagline{color:#ffd700;font-size:14px}
+main{padding:25px 15px}
+.card{background:white;padding:25px 15px;border-radius:12px;box-shadow:0 2px 8px #ccc}
+button{background:#e52332;color:white;border:0;padding:14px 25px;border-radius:8px;font-size:17px;margin:10px}
+a{color:white;text-decoration:none}
+footer{padding:20px;color:#555;font-size:13px}
+</style>
+</head>
+<body>
+<header>
+<img src="./icon-192.png" class="logo" alt="MTT News Logo">
+<h1>महाराष्ट्र टुडे TV न्यूज 24×7</h1>
+<div class="tagline">महाराष्ट्राचा विश्वास, सत्याचा ध्यास</div>
+</header>
+<main>
+<div class="card">
+<h2>आपले स्वागत आहे!</h2>
+<p>बातमी जनतेच्या हक्काची...</p>
+<a href="https://mahatodaytvnews.blogspot.com/">
+<button>बातम्या वाचा</button>
+</a>
+</div>
+</main>
+<footer>© महाराष्ट्र टुडे TV न्यूज 24×7</footer>
+<script>
+if ("serviceWorker" in navigator) {
+window.addEventListener("load", () => {
+navigator.serviceWorker.register("./service-worker.js")
+.catch(error => console.error(error));
+});
+}
+</script>
+</body>
+</html>
+
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="theme-color" content="#10264a">
