@@ -1,7 +1,6 @@
 
-const CACHE_NAME = "mtt-news-v1";
-
-const OFFLINE_URL = "/offline.html";
+const CACHE_NAME = "mtt-news-v2";
+const OFFLINE_URL = new URL("offline.html", self.registration.scope).href;
 
 self.addEventListener("install", event => {
   event.waitUntil(
@@ -9,7 +8,6 @@ self.addEventListener("install", event => {
       cache.add(OFFLINE_URL)
     )
   );
-
   self.skipWaiting();
 });
 
@@ -17,12 +15,11 @@ self.addEventListener("activate", event => {
   event.waitUntil(
     caches.keys().then(keys =>
       Promise.all(
-        keys.filter(key => key !== CACHE_NAME)
+        keys.filter(key => key.startsWith("mtt-news-") && key !== CACHE_NAME)
         .map(key => caches.delete(key))
       )
     )
   );
-
   self.clients.claim();
 });
 
