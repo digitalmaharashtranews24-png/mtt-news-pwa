@@ -3,20 +3,20 @@
   "name": "महाराष्ट्र टुडे TV न्यूज 24×7",
   "short_name": "MTT News",
   "description": "महाराष्ट्राचा विश्वास, सत्याचा ध्यास",
-  "start_url": "https://mahatodaytvnews.blogspot.com/",
-  "scope": "https://mahatodaytvnews.blogspot.com/",
+  "start_url": "./index.html",
+  "scope": "./",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#ffffff",
   "theme_color": "#10264a",
   "icons": [
     {
-      "src": "icon-192.png",
+      "src": "./icon-192.png",
       "sizes": "192x192",
       "type": "image/png"
     },
     {
-      "src": "icon-512.png",
+      "src": "./icon-512.png",
       "sizes": "512x512",
       "type": "image/png"
     }
